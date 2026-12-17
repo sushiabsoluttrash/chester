@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>Obrigado, Cheché! — Uma homenagem ao professor Chester</title>
+  <meta name="description"
+    content="Um site exagerado de agradecimento ao professor Chester, o Cheché, pela trajetória juntos na Unibes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Sora:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet" />
+
+  <noscript>
+    <style>
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important
+      }
+    </style>
+  </noscript>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div id="progressBar" aria-hidden="true"></div>
+  <div id="cursorGlow" aria-hidden="true"></div>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="logo" href="#topo" aria-label="Voltar ao topo"><span class="star" aria-hidden="true">★</span> CHECHÉ</a>
+    <nav aria-label="Seções da homenagem">
+      <a href="#carta">Carta</a>
+      <a href="#brincar">Brincar</a>
+      <a href="#certificado">Certificado</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="soundBtn" type="button" aria-label="Ligar ou desligar os sons" title="Som">♪</button>
+      <button class="icon-btn" id="partyBtn" type="button" aria-label="Ativar o modo festa"
+        title="Modo festa">✦</button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Alternar tema claro e escuro"
+        title="Tema">◐</button>
+    </div>
+  </header>
+
+  <main id="topo">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-label="Homenagem ao professor Chester">
+      <svg class="burst" viewBox="0 0 200 200" aria-hidden="true">
+        <path fill="#FFC700"
+          d="M100 0l9 34 22-27-4 35 31-16-16 31 35-4-27 22 34 9-34 9 27 22-35-4 16 31-31-16 4 35-22-27-9 34-9-34-22 27 4-35-31 16 16-31-35 4 27-22-34-9 34-9-27-22 35 4-16-31 31 16-4-35 22 27z" />
+      </svg>
+      <span class="sticker st1" data-toast="Isso aqui é código, Cheché. Código de gratidão.">&lt;/&gt;</span>
+      <span class="sticker st2" data-toast="Ponto e vírgula: porque essa história não acaba aqui;">;</span>
+      <span class="sticker st3" data-toast="Chaves abertas para novas possibilidades.">{ }</span>
+      <span class="sticker st4" data-toast="Estrela de professor lendário, confirmada.">★</span>
+      <span class="sticker st5"
+        data-toast="console.log('obrigado') — executado com sucesso.">console.log("obrigado")</span>
+      <span class="sticker st6" data-toast="Nota máxima, sem precisar de recuperação.">nota: 10/10</span>
+
+      <div class="wrap inner">
+        <span class="badge"><span class="dot" aria-hidden="true"></span> HOMENAGEM DE SEU ALUNO DA · UNIBES - ANDREW</span>
+        <h1>
+          <span class="line1">Obrigado,</span>
+          <span class="line2" id="heroName" aria-label="Cheché!"></span>
+        </h1>
+        <p class="sub">Para o professor <strong>Chester</strong> — esse é um conto sobre você <strong>Chester</strong> — por toda a
+          trajetória que vivemos juntos na <strong>Unibes</strong>. Você foi um exemplo de pessoa, a gente, conversou, e
+          eu te considero um amigo, um ótimo amigo pra mim.
+          Eu adorei cada momento com você,
+          Um agradecimento normal era pouco. Então fiz esse site, por conta que, você merece. </p>
+        <div class="cta">
+          <button class="btn pink magnetic" id="confettiBtn" type="button">Soltar confete ★</button>
+          <a class="btn magnetic" href="#carta">Começar a homenagem <span class="arr" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="mq-wrap" aria-hidden="true">
+      <div class="marquee">
+        <div class="track" id="mq1"></div>
+      </div>
+    </div>
+
+    <!-- ================= CARTA ================= -->
+    <section class="section" id="carta">
+      <div class="wrap">
+        <div class="reveal">
+          <span class="kicker">// carta aberta</span>
+          <h2>Antes de tudo,<br /><span class="hl">uma carta pra você</span></h2>
+        </div>
+        <div class="carta-grid">
+          <article class="letter-card tilt reveal">
+            <span class="tape">para: Chester · o Cheché</span>
+            <h3>Chester,</h3>
+            <p>Quero abrir essa carta dizendo sobre o senhor, que ajudou não só eu, mas tenho certeza que algum outro aluno,
+              pois quando o assunto é programar e ensinar você consegue fazer isso muito bem <strong>Chester</strong>, 
+              sem você, não faria eu enxergar todas essas oportunidades que tenho hoje, de aprender e melhorar, e abrir mão de certas coisas
+              para melhorar no futuro, e um dia eu alcançar você, ou até te superar, achon dificil, mas talvez possa acontencer, um dia vou tirar 
+              uma foto, em um lugar que faça você mostrar pros seus alunos (caso você ainda tenha), e você pode usar esta carta, como exemplo.
+              você nunca desistiu de mim. Obrigado.</p>
+            <p>Obrigado também pela <strong>paciência</strong> nas dúvidas repetidas, pelas <strong>explicações</strong> que
+              faziam eu entender a porra inteira, e por acreditar que eu posso vencer, não só eu, 
+              muito provavelmente muitos outros alunos. Cada aula na
+              <strong>Unibes</strong> foi um passo, e pra mim, unibes não é unibes, sem o chester.</p>
+            <p>Fiz essa merda de site colorido sim, se eu chegasse em você só falando um “valeu, professor”
+              até mesmo eu ia querer me dar um tapão.
+              tamanho da gratidão. sinceramente não tenho como agradecer mais, pois oque eu vivi, aqui dentro com você foi só o começo. <strong>Obrigado por tudo, Cheché.</strong></p>
+            <span class="sign">— Andrew, seu aluno da Unibes</span>
+          </article>
+          <div class="stats reveal d1" aria-label="Números da gratidão">
+            <div class="stat">
+              <div class="num">∞</div>
+              <div class="lbl">de gratidão</div>
+            </div>
+            <div class="stat">
+              <div class="num"><span data-count="100">0</span>%</div>
+              <div class="lbl">de respeito</div>
+            </div>
+            <div class="stat">
+              <div class="num"><span data-count="10">0</span>/10</div>
+              <div class="lbl">nota do professor</div>
+            </div>
+            <div class="stat">
+              <div class="num"><span data-count="0">0</span></div>
+              <div class="lbl">reclamações sobre você. "(só da turma B...)" </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="mq-wrap" aria-hidden="true">
+      <div class="marquee rev">
+        <div class="track" id="mq2"></div>
+      </div>
+    </div>
+
+    <!-- ================= BRINCAR ================= -->
+    <section class="section" id="brincar">
+      <div class="wrap">
+        <div class="center reveal">
+          <span class="kicker">// área do js</span>
+        </div>
+
+        <div class="play-grid">
+          <div class="panel clicker reveal">
+            <h3>O botão da gratidão</h3>
+            <button class="big-btn" id="bigBtn" type="button">Aperta aqui, Cheché!</button>
+            <div class="click-stats">
+              <span class="cs">obrigados: <b id="clickCount">0</b></span>
+              <span class="cs">nível: <b id="levelLabel">1</b></span>
+              <span class="cs">recorde de combo: <b id="bestCombo">0</b></span>
+            </div>
+            <div class="combo" aria-hidden="true">
+              <div class="bar" id="comboBar"></div>
+            </div>
+            <p class="click-msg" id="clickMsg">Vai, sem medo. Ele aguenta.</p>
+          </div>
+
+          <div class="panel reveal d1">
+            <div class="terminal" aria-label="Código de agradecimento sendo digitado">
+              <div class="term-head" aria-hidden="true"><i class="r"></i><i class="y"></i><i
+                  class="g"></i><span>obrigado-cheche.js — Unibes</span></div>
+              <pre><code id="terminalText"></code><span class="cursor" aria-hidden="true"></span></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICADO ================= -->
+    <section class="section" id="certificado">
+      <div class="wrap">
+        <div class="center reveal">
+          <span class="kicker">// documento oficial</span>
+          <h2>Certificado de<br /><span class="hl2">lenda da Unibes</span></h2>
+        </div>
+
+        <div class="cert reveal" id="cert">
+          <p class="cert-kicker">Certificado oficial de lenda</p>
+          <h3>Professor Lendário</h3>
+          <div class="name">CHESTER</div>
+          <p>Por aguentar tanto, aluno arrombadinho, e que fuma uma maconha, você ganha o certificado, de melhor professor.
+            </p>
+          <div class="seal" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs>
+                <path id="sealCircle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
+              </defs>
+              <circle cx="60" cy="60" r="58" fill="var(--yellow)" stroke="var(--line)" stroke-width="3" />
+              <text font-family="JetBrains Mono, monospace" font-weight="700" font-size="11.5" letter-spacing="2.5"
+                fill="#1B1235">
+                <textPath href="#sealCircle">LENDA OFICIAL ★ UNIBES ★ CHECHÉ ★ </textPath>
+              </text>
+            </svg>
+            <span class="core">★</span>
+          </div>
+          <div class="big-stamp" aria-hidden="true">Aprovado<br />pelo mestre do html - felipe </div>
+        </div>
+
+        <div class="cert-actions reveal">
+          <button class="btn pink magnetic" id="stampBtn" type="button">Carimbar certificado</button>
+          <button class="btn ghost magnetic" id="copyBtn" type="button">Copiar mensagem de agradecimento</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL ================= -->
+    <section class="final">
+      <div class="wrap reveal">
+        <div class="mega">
+          <span class="outline">Obrigado</span>
+          <span class="solid">por tudo,</span>
+          <span class="outline">Chester!</span>
+        </div>
+  
+        <div class="cta">
+          <button class="btn pink magnetic" id="finalConfetti" type="button">Chuva de confete ★</button>
+          <a class="btn ghost magnetic" href="#topo">Voltar ao topo ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="f-logo">★ CHECHÉ ★</div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="easter" aria-hidden="true">
+    <div class="box">
+      <h3>Você achou o segredo!</h3>
+      <p>CHECHÉ, CHECHÉ, CHECHÉ! ★★★</p>
+    </div>
+  </div>
+
+</body>
+
+</html>
